@@ -1,0 +1,58 @@
+# Django Application Requirements
+# For Python 3.10+
+
+# Core Framework
+Django>=4.2,<5.0
+psycopg2-binary>=2.9.9
+
+# Environment Variables
+python-decouple>=3.8
+
+# Security
+django-csp>=3.8
+django-cors-headers>=4.3.0
+
+# Image handling (if needed)
+Pillow>=10.1.0
+
+# API Framework (optional but recommended)
+djangorestframework>=3.14.0
+
+# Admin enhancements (optional)
+django-admin-interface>=0.26.0
+
+# Testing
+pytest>=7.4.0
+pytest-django>=4.7.0
+pytest-cov>=4.1.0
+factory-boy>=3.3.0
+
+# Code Quality
+black>=23.12.0
+isort>=5.13.0
+flake8>=6.1.0
+pylint>=3.0.0
+
+# Development
+django-debug-toolbar>=4.2.0
+ipython>=8.18.0
+
+# Production Server
+gunicorn>=21.2.0
+
+# Monitoring & Logging
+sentry-sdk>=1.39.0
+
+# Caching (optional but recommended)
+redis>=5.0.1
+django-redis>=5.4.0
+
+# Task Queue (optional)
+celery>=5.3.4
+
+# Database Optimization
+django-extensions>=3.2.3
+
+# Date/Time utilities
+python-dateutil>=2.8.2
+pytz>=2023.3
